@@ -138,7 +138,7 @@
 
 ### 1. 启用 / 禁用用户
 
-* 请求地址：`POST /api/auth/admin/user/enabled`​
+* 请求地址：`PUT /api/auth/admin/user/enabled`​
 * 请求体
 
 ```json
