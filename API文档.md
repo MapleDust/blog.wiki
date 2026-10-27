@@ -84,7 +84,7 @@
 
 ```
 {
-  "username": "test001",
+  "email": "test001",
   "password": "123456"
 }
 ```
